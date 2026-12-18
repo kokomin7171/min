@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="ja">
 <head>
@@ -17,18 +18,29 @@
     <form id="todo-form" class="todo-form">
       <label for="todo-input">やること</label>
       <div class="form-row">
-        <input id="todo-input" type="text" maxlength="100" required>
-        <button type="submit">追加</button>
+        <input id="todo-input" type="text"
+          maxlength="100" required>
       </div>
+
+      <label for="todo-category">カテゴリー</label>
+      <select id="todo-category">
+        <option value="study">勉強</option>
+        <option value="home">家のこと</option>
+        <option value="hobby">趣味</option>
+        <option value="other">その他</option>
+      </select>
+
+      <button type="submit">追加</button>
     </form>
 
-    <section class="todo-section" aria-labelledby="todo-heading">
-      <div class="section-heading">
-        <h2 id="todo-heading">一覧</h2>
-      </div>
+    <section class="todo-section">
+      <h2>一覧</h2>
       <ul id="todo-list" class="todo-list"></ul>
-      <p id="empty-message" class="empty-message">ToDoはありません。</p>
+      <p id="empty-message" class="empty-message">
+        ToDoはありません。
+      </p>
     </section>
+
     <footer>データはこのブラウザに保存されます。</footer>
   </main>
 </body>
